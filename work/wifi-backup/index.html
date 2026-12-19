@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Designing Verizon's new backup internet service · Abhishek Bora</title>
+<meta name="claude:search" content="A portfolio project page about Wi-Fi Backup in the Verizon Home app: snapshot, five step process, research, the session card, onboarding and the final flows.">
+<meta name="description" content="Keeping homes online when the internet goes down.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Geist:wght@400;500&family=Geist+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../../css/case.css">
+<link rel="stylesheet" href="../../css/project.css">
+<link rel="stylesheet" href="../../css/story.css">
+<link rel="stylesheet" href="../../css/ds.css">
+</head><body>
+<nav class="nav"><div class="wrap"><a class="mark" href="../../index.html">← All work</a>
+<ul><li><a href="../../resume.pdf" target="_blank" rel="noopener">Resume</a></li><li><a href="https://www.linkedin.com/in/abhishekbora/" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="https://dribbble.com/abhishek_bora" target="_blank" rel="noopener">Dribbble</a></li></ul></div></nav>
+<main class="wrap">
+
+<header class="head"><span class="label">Verizon · Home app</span><h1>Designing Verizon's new backup internet service</h1>
+<p class="lede">Keeping homes online when the internet goes down.</p>
+<div class="facts"><div><span class="label">Role</span><span>Principal Designer</span></div><div><span class="label">Timeline</span><span>One quarter, 2025</span></div><div><span class="label">Team</span><span>Product, engineering, marketing and research</span></div><div><span class="label">Platform</span><span>Verizon Home app, iOS and Android</span></div></div></header>
+
+<section class="sn">
+<div><h3><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg>The challenge</h3><p>When home internet goes down, work, calls and smart homes stop with it. Wi-Fi Backup gives customers a backup router and seven 24-hour sessions a month.</p><ul style="margin-top:10px"><li><b style="font-weight:500">Business goal:</b> launch Wi-Fi Backup as a simple add-on in the Verizon Home app, also for homes where Fios and 5G Home are not available.</li><li><b style="font-weight:500">Customer goal:</b> stay online during an outage and always know how much backup is left.</li></ul></div>
+<div><h3><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>What we observed</h3><p>People expected far less than seven 24-hour sessions, and they would check them during a stressful outage. The allowance had to make sense at a glance.</p></div>
+<div><h3><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 3l5 5L8 21H3v-5L16 3z"/></svg>What I did</h3><ul><li>Owned the design from research to launch.</li><li>Turned a text-only spec into one visual card: a block for each session, with colour used only for state.</li><li>Designed the onboarding tour and every flow, from trial to extending a session.</li></ul></div>
+<div><h3><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20h18"/><path d="M4 16l5-5 4 3 7-8"/></svg>Result</h3><ul><li>Launched in the Verizon Home app.</li><li>30% faster onboarding in internal testing.</li><li>About 2 uses per customer in the first 3 months, which fits a product used only during outages.</li></ul></div>
+</section>
+
+<hr style="margin-top:clamp(28px,4vw,40px)">
+<h2 class="h2">My process</h2><p class="s" style="margin-top:6px">Built on Verizon's design process.</p>
+<div class="proc"><div data-s="understand"><span class="label">01</span><b>Understand</b><p>Who needs backup, and how they would use it</p></div><div data-s="frame"><span class="label">02</span><b>Frame</b><p>Sessions and time left at a glance</p></div><div data-s="explore"><span class="label">03</span><b>Explore</b><p>Ways to show sessions and time</p></div><div data-s="test"><span class="label">04</span><b>Test</b><p>Progress bar and onboarding</p></div><div data-s="ship"><span class="label">05</span><b>Ship and measure</b><p>MVP launch in the Home app</p></div></div>
+<hr>
+
+<div class="stepwrap">
+<nav class="stepbar" aria-label="Process steps"><a href="#understand">01 Understand</a><a href="#frame">02 Frame</a><a href="#explore">03 Explore</a><a href="#test">04 Test</a><a href="#ship">05 Ship and measure</a></nav>
+<section class="ch" id="understand"><span class="n">01 · Understand</span><h2>Who needs backup, and what they expect</h2>
+<p>Wi-Fi Backup was new for Verizon. Customers get a backup router and seven 24-hour sessions a month, managed in the Verizon Home app. It is for people who cannot afford to go offline, such as remote workers, smart homes, rural homes and small businesses.</p><p style="margin-top:10px">Research looked at each step a customer goes through: buying it, setting it up, trying it and managing sessions. Three findings shaped the design.</p><div class="learn c3" style="margin-top:16px"><div class="th"><b>They expected less</b><span>About 4 hours, worth $5 to $10 a month.</span></div><div class="th"><b>They wanted it simple</b><span>Easy setup and a smooth switch.</span></div><div class="th"><b>They would use it in an emergency</b><span>Often stressed, trying to reach family.</span></div></div><p class="sowhat">So sessions and time left had to be clear at a glance.</p>
+</section>
+<section class="ch" id="frame"><span class="n">02 · Frame</span><h2>One card to start a session, track time and see what is left</h2>
+<div class="fr"><div><h3>The problem</h3><p>Seven sessions of 24 hours are hard to track.</p></div><div><h3>The question we designed for</h3><p>How might we show sessions left and time left at a glance, with one clear action?</p></div></div>
+</section>
+<section class="ch" id="explore"><span class="n">03 · Explore</span><h2>One block for each session</h2>
+<p>Each session became one block, so used, active and remaining sessions show at a glance. Colour appears only to show state.</p><div class="wb">
+<div>
+<div class="wcard" id="wcard" aria-live="polite">
+<div class="top"><strong>Wi‑Fi Backup</strong><span class="pill" id="wpill">Session 1 is active</span></div>
+<div class="left" id="wleft"><b>24 Hrs</b> left in session 1</div>
+<div class="bar"><i id="wbar"></i></div>
+<div class="blocks" id="wblocks"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span></div>
+<div class="meta"><span id="wrem">6 sessions remaining</span><span>Ends on Oct 23 at 5:18pm</span></div>
+<button class="action" id="wact" type="button" tabindex="-1">Pause Session</button>
+</div>
+<div class="wstates" role="group" aria-label="Session state">
+<button type="button" data-s="active" style="--c:#2f9e44" aria-pressed="true"><i></i>Active</button>
+<button type="button" data-s="paused" style="--c:#b8a316" aria-pressed="false"><i></i>Paused</button>
+<button type="button" data-s="expiring" style="--c:#e5484d" aria-pressed="false"><i></i>Expiring</button>
+<button type="button" data-s="next" style="--c:#2f9e44" aria-pressed="false"><i></i>Session 2</button>
+</div>
+</div>
+<div class="wb-copy">
+<h3>Try the session card</h3>
+<p>Tap a state to see the card change.</p>
+<div class="legend">
+<div style="--c:#2f9e44"><i></i><span><b>Green</b> means a session is running.</span></div>
+<div style="--c:#b8a316"><i></i><span><b>Yellow</b> means it is paused and time is saved.</span></div>
+<div style="--c:#e5484d"><i></i><span><b>Red</b> means it is about to run out.</span></div>
+</div>
+</div>
+</div>
+<script>
+{const S={
+active:{tint:'#e9f6ea',tone:'#2f9e44',pill:'Session 1 is active',left:'<b>24 Hrs</b> left in session 1',bar:100,on:0,used:0,rem:'6 sessions remaining',act:'Pause Session'},
+paused:{tint:'#f7f4dc',tone:'#b8a316',pill:'Session 1 is paused',left:'<b>22 Hrs</b> left in session 1',bar:92,on:0,used:0,rem:'6 sessions remaining',act:'Continue Session'},
+expiring:{tint:'#fde6e6',tone:'#e5484d',pill:'Session 1 is active',left:'<b>1 Hr</b> left in session 1',bar:5,on:0,used:0,rem:'6 sessions remaining',act:'Extend Session'},
+next:{tint:'#e9f6ea',tone:'#2f9e44',pill:'Session 2 is active',left:'<b>24 Hrs</b> left in session 2',bar:100,on:1,used:1,rem:'5 sessions remaining',act:'Pause Session'}};
+const card=document.getElementById('wcard'),blocks=[...document.querySelectorAll('#wblocks span')],btns=[...document.querySelectorAll('.wstates button')];
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function set(k){const s=S[k];card.style.setProperty('--tint',s.tint);card.style.setProperty('--tone',s.tone);
+document.getElementById('wpill').textContent=s.pill;document.getElementById('wleft').innerHTML=s.left;
+document.getElementById('wbar').style.width=s.bar+'%';document.getElementById('wrem').textContent=s.rem;document.getElementById('wact').textContent=s.act;
+blocks.forEach((b,i)=>{b.className=i===s.on?'on':(i<s.used?'used':'');b.textContent=i<s.used?'✓':String(i+1)});
+btns.forEach(b=>b.setAttribute('aria-pressed',b.dataset.s===k));}
+let auto=null,order=['active','paused','expiring','next'],idx=0;
+btns.forEach(b=>b.addEventListener('click',()=>{clearInterval(auto);auto=null;card.dataset.touched='1';set(b.dataset.s)}));
+if(!reduce&&'IntersectionObserver' in window){new IntersectionObserver(es=>es.forEach(e=>{
+if(e.isIntersecting&&!auto&&!card.dataset.touched){auto=setInterval(()=>{idx=(idx+1)%4;set(order[idx])},2600)}
+else if(!e.isIntersecting&&auto){clearInterval(auto);auto=null}}),{threshold:.5}).observe(card)}
+set('active');}
+</script>
+<p style="margin-top:28px">The same card in the Verizon Home app.</p><div class="decs d4"><figure><figcaption><b>Active</b></figcaption><figure><img src="../../m/w-active.webp" alt="" loading="lazy"></figure></figure><figure><figcaption><b>Paused</b></figcaption><figure><img src="../../m/w-paused.webp" alt="" loading="lazy"></figure></figure><figure><figcaption><b>Expiring</b></figcaption><figure><img src="../../m/w-extend.webp" alt="" loading="lazy"></figure></figure><figure><figcaption><b>Next session</b></figcaption><figure><img src="../../m/w-s2.webp" alt="" loading="lazy"></figure></figure></div>
+</section>
+<section class="ch" id="test"><span class="n">04 · Test</span><h2>A calm progress bar, and a shorter onboarding</h2>
+<div class="ub vid-r" style="border-top:0;margin-top:0"><div><p>A countdown timer felt stressful, so it became a calm progress bar.</p><p>Onboarding was cut to the essentials, using what worked for leading mobile providers. This short tour was 30% faster in internal testing.</p></div><figure><video class="vidph" src="v/onboarding.mp4" muted loop playsinline autoplay preload="metadata" aria-label="Onboarding tour"></video></figure></div>
+</section>
+<section class="ch" id="ship"><span class="n">05 · Ship and measure</span><h2>Every flow, from trial to extending a session</h2>
+<p>All the flows that launched in the Verizon Home app.</p><figure style="margin-top:20px"><img class="img" src="v/final.webp" alt="All Wi-Fi Backup flows: trial, start, pause and extend" loading="lazy"></figure>
+</section>
+
+</div>
+
+
+<div class="next" style="margin-top:40px"><a href="../../index.html"><span class="label">Back</span><span>All work</span></a><a href="../bluejeans-mobile/index.html" style="text-align:right"><span class="label">Next project</span><span>Leading the BlueJeans mobile and browser experience →</span></a></div>
+</main>
+<footer class="wrap">Abhishek Bora · Bangalore, India · <a href="mailto:abhishekbora86@gmail.com">abhishekbora86@gmail.com</a> · <a href="https://www.linkedin.com/in/abhishekbora/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://dribbble.com/abhishek_bora" target="_blank" rel="noopener">Dribbble</a></footer>
+<script>
+{const L=[...document.querySelectorAll('.stepbar a')];
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)L.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id))}),{rootMargin:'-40% 0px -55% 0px'});
+['understand','frame','explore','test','ship'].forEach(id=>{const el=document.getElementById(id);if(el)io.observe(el)});
+document.querySelectorAll('.proc [data-s]').forEach(d=>{d.style.cursor='pointer';d.addEventListener('click',()=>document.getElementById(d.dataset.s).scrollIntoView({behavior:'smooth'}))});}
+</script>
+</body></html>

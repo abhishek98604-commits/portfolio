@@ -6,6 +6,8 @@ Live site: GitHub Pages (Settings → Pages → main / root).
 | Part | Folder |
 |---|---|
 | Main page | `index.html` |
+| Case studies | `work/plan-selection`, `work/wifi-backup`, `work/mobile-home`, `work/bluejeans-mobile`, `work/bluejeans-rooms`, `work/practo-diagnostics` |
+| Case study styles | `css/case.css` |
 | Images, videos | `m/` |
 | Verizon prototype | `proto/` |
 | BlueJeans Rooms prototype | `rooms/` (images in `rooms/img/`) |

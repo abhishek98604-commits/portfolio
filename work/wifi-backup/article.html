@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Designing Verizon's new backup internet service · Abhishek Bora</title>
+<meta name="claude:search" content="A short article about designing Wi-Fi Backup, a new backup internet service in the Verizon Home app, followed by the designs: the process, how the service works, the interactive session card, setup screens, session screens, error states and the onboarding tour.">
+<meta name="description" content="When home internet goes down, people need to know how much backup is left. One card shows it at a glance.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap">
+<link rel="stylesheet" href="../../css/case.css">
+<link rel="stylesheet" href="../../css/project.css">
+<link rel="stylesheet" href="../../css/story.css">
+<link rel="stylesheet" href="../../css/ds.css">
+<link rel="stylesheet" href="../../css/article.css">
+</head><body>
+<nav class="nav"><div class="wrap"><a class="mark" href="../../index.html">← All work</a>
+<ul><li><a href="../../resume.pdf" target="_blank" rel="noopener">Resume</a></li><li><a href="https://www.linkedin.com/in/abhishekbora/" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="https://dribbble.com/abhishek_bora" target="_blank" rel="noopener">Dribbble</a></li></ul></div></nav>
+<main class="wrap">
+
+<article class="art">
+<p class="meta">Verizon · Principal Designer · One quarter, 2025 · Verizon Home app, iOS and Android</p>
+<h1>Designing Verizon's new backup internet service</h1>
+<hr>
+
+<h2>Why this mattered</h2>
+<p>When home internet goes down, people cannot work or make calls. Wi-Fi Backup was a new service for Verizon. <b>Customers get a backup router and seven 24-hour sessions a month, managed in the Verizon Home app.</b></p>
+<p>For Verizon, it keeps customers connected during outages, and it reaches homes where Fios is not available or 5G is weak.</p>
+<p>As the only designer, <b>I owned the design from research to launch</b>, working with product, engineering and marketing.</p>
+
+<h2>What we learned</h2>
+<p>The service is for people who cannot afford to go offline, such as remote workers, smart homes, rural homes and small businesses. Research followed customers through each step: buying it, setting it up, trying it and managing sessions. We also studied how leading mobile providers handle setup.</p>
+<ul>
+<li><b>People expected about 4 hours of backup</b>, worth $5 to $10 a month.</li>
+<li>They wanted easy setup and a smooth switch to backup.</li>
+<li>They would use it in an emergency, often stressed and trying to reach family.</li>
+<li>Without guidance, people could not understand how the service works, and they would be stranded.</li>
+</ul>
+
+<h2>The real problem</h2>
+<p>The product team had already set the offer: seven sessions of 24 hours each. That was far more than people expected, and it came only as a text spec. People would check it during an outage, when they are stressed.</p>
+<p><b>The card had to show sessions left and time left at a glance, with one clear action.</b></p>
+
+<h2>Finding the answer</h2>
+<p>I turned the text spec into one visual card. <b>Each session became a block</b>, so used, active and remaining sessions show at a glance.</p>
+<ul>
+<li>Colour appears only to show whether a session is running, paused or about to run out.</li>
+<li>Used sessions get a tick.</li>
+<li>A countdown timer felt stressful, so time left became a calm progress bar.</li>
+</ul>
+<p>I also proposed two things that were not in the plan. The first was an <b>onboarding tour</b>. With the product manager, I worked out which part people found hardest to understand, which was how the service works. I then shaped the steps using marketing copy and a quick check with users. Setup took 15 to 20 minutes without the tour. In internal tests with and without it, <b>setup was 30% faster with the tour.</b></p>
+<p>The second was a <b>free trial session</b>, so people can try Wi-Fi Backup before they use one of their real sessions.</p>
+
+<h2>The outcome</h2>
+<ul>
+<li><b>Launched in the Verizon Home app</b>, with every flow covered: trial, starting a session, pausing and extending.</li>
+<li>About 2 uses per customer in the first 3 months, which fits a service used only during outages.</li>
+<li>The service launched with very few issues.</li>
+</ul>
+</article>
+
+<section class="designs">
+
+<div class="blockd">
+<p class="cap"><b>How I worked</b>I followed Verizon's design process, which has five steps.</p>
+<ol class="pflow">
+<li><span>01</span><b>Understand</b>Who needs backup, and each step from buying to managing</li>
+<li><span>02</span><b>Frame</b>Sessions and time left at a glance, with one clear action</li>
+<li><span>03</span><b>Explore</b>Blocks, timers and progress bars for the session card</li>
+<li><span>04</span><b>Test</b>Setup with and without the onboarding tour</li>
+<li><span>05</span><b>Ship and measure</b>Launched in the Verizon Home app with every flow covered</li>
+</ol>
+</div>
+
+<div class="blockd">
+<p class="cap"><b>How Wi-Fi Backup works</b>Customers set it up once, and then start a session whenever their main internet goes down.</p>
+<div class="howgrid">
+<div class="howrow"><span class="howlabel">Setting it up</span>
+<ol class="hsteps"><li><b>Unbox</b>Open the box and read the setup insert</li><li><b>Get the app</b>Download the Verizon Home app and follow setup</li><li><b>Install the Gateway</b>Place it where the signal is strong</li><li><b>Start the trial</b>Name the network and connect devices</li></ol></div>
+<div class="howrow"><span class="howlabel">Using it</span>
+<ol class="hsteps"><li><b>Start a session</b>In the Verizon Home app</li><li><b>Or from the portal</b>In the broadband portal on a computer</li><li><b>Check the status</b>See time left and start a new session</li><li><b>Manage it</b>Billing and settings in My Verizon</li></ol></div>
+</div>
+</div>
+
+<div class="blockd">
+<div class="wb">
+<div>
+<div class="wcard" id="wcard" aria-live="polite">
+<div class="top"><strong>Wi‑Fi Backup</strong><span class="pill" id="wpill">Session 1 is active</span></div>
+<div class="left" id="wleft"><b>24 Hrs</b> left in session 1</div>
+<div class="bar"><i id="wbar"></i></div>
+<div class="blocks" id="wblocks"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span></div>
+<div class="meta"><span id="wrem">6 sessions remaining</span><span>Ends on Oct 23 at 5:18pm</span></div>
+<button class="action" id="wact" type="button" tabindex="-1">Pause Session</button>
+</div>
+<div class="wstates" role="group" aria-label="Session state">
+<button type="button" data-s="active" style="--c:#2f9e44" aria-pressed="true"><i></i>Active</button>
+<button type="button" data-s="paused" style="--c:#b8a316" aria-pressed="false"><i></i>Paused</button>
+<button type="button" data-s="expiring" style="--c:#e5484d" aria-pressed="false"><i></i>Expiring</button>
+<button type="button" data-s="next" style="--c:#2f9e44" aria-pressed="false"><i></i>Session 2</button>
+</div>
+</div>
+<div class="wb-copy">
+<h3>The session card</h3>
+<p>Tap a state to see how the card changes.</p>
+<div class="legend">
+<div style="--c:#2f9e44"><i></i><span><b>Green</b> means a session is running.</span></div>
+<div style="--c:#b8a316"><i></i><span><b>Yellow</b> means it is paused and time is saved.</span></div>
+<div style="--c:#e5484d"><i></i><span><b>Red</b> means it is about to run out.</span></div>
+</div>
+</div>
+</div>
+<script>
+{const S={
+active:{tint:'#e9f6ea',tone:'#2f9e44',pill:'Session 1 is active',left:'<b>24 Hrs</b> left in session 1',bar:100,on:0,used:0,rem:'6 sessions remaining',act:'Pause Session'},
+paused:{tint:'#f7f4dc',tone:'#b8a316',pill:'Session 1 is paused',left:'<b>22 Hrs</b> left in session 1',bar:92,on:0,used:0,rem:'6 sessions remaining',act:'Continue Session'},
+expiring:{tint:'#fde6e6',tone:'#e5484d',pill:'Session 1 is active',left:'<b>1 Hr</b> left in session 1',bar:5,on:0,used:0,rem:'6 sessions remaining',act:'Extend Session'},
+next:{tint:'#e9f6ea',tone:'#2f9e44',pill:'Session 2 is active',left:'<b>24 Hrs</b> left in session 2',bar:100,on:1,used:1,rem:'5 sessions remaining',act:'Pause Session'}};
+const card=document.getElementById('wcard'),blocks=[...document.querySelectorAll('#wblocks span')],btns=[...document.querySelectorAll('.wstates button')];
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function set(k){const s=S[k];card.style.setProperty('--tint',s.tint);card.style.setProperty('--tone',s.tone);
+document.getElementById('wpill').textContent=s.pill;document.getElementById('wleft').innerHTML=s.left;
+document.getElementById('wbar').style.width=s.bar+'%';document.getElementById('wrem').textContent=s.rem;document.getElementById('wact').textContent=s.act;
+blocks.forEach((b,i)=>{b.className=i===s.on?'on':(i<s.used?'used':'');b.textContent=i<s.used?'✓':String(i+1)});
+btns.forEach(b=>b.setAttribute('aria-pressed',b.dataset.s===k));}
+let auto=null,order=['active','paused','expiring','next'],idx=0;
+btns.forEach(b=>b.addEventListener('click',()=>{clearInterval(auto);auto=null;card.dataset.touched='1';set(b.dataset.s)}));
+if(!reduce&&'IntersectionObserver' in window){new IntersectionObserver(es=>es.forEach(e=>{
+if(e.isIntersecting&&!auto&&!card.dataset.touched){auto=setInterval(()=>{idx=(idx+1)%4;set(order[idx])},2600)}
+else if(!e.isIntersecting&&auto){clearInterval(auto);auto=null}}),{threshold:.5}).observe(card)}
+set('active');}
+</script>
+
+</div>
+
+<div class="blockd">
+<p class="cap"><b>Setting it up</b>These are the setup screens in order. The trial session starts as soon as the Gateway is ready.</p>
+<div class="sflow f5"><figure><figcaption><span class="num">1</span>Welcome</figcaption><div class="shot"><img src="v/s-welcome.webp" alt="Welcome" loading="lazy"></div></figure><div class="tap"><span>Tap Continue</span></div><figure><figcaption><span class="num">2</span>Place the Gateway</figcaption><div class="shot"><img src="v/s-move.webp" alt="Place the Gateway" loading="lazy"></div></figure><div class="tap"><span>Tap Continue</span></div><figure><figcaption><span class="num">3</span>Trial session starts</figcaption><div class="shot"><img src="v/s-ready.webp" alt="Trial session starts" loading="lazy"></div></figure><div class="tap"><span>Tap Continue</span></div><figure><figcaption><span class="num">4</span>Connect devices</figcaption><div class="shot"><img src="v/s-connect.webp" alt="Connect devices" loading="lazy"></div></figure><div class="tap"><span>Tap Continue</span></div><figure><figcaption><span class="num">5</span>Rate the setup</figcaption><div class="shot"><img src="v/s-survey.webp" alt="Rate the setup" loading="lazy"></div></figure></div>
+</div>
+
+<div class="blockd">
+<p class="cap"><b>Using a session</b>These are the main screens for starting and extending a session.</p>
+<div class="sflow f5"><figure><figcaption><span class="num">1</span>Not active</figcaption><div class="shot"><img src="v/u-inactive.webp" alt="Not active" loading="lazy"></div></figure><div class="tap"><span>Tap Start session</span></div><figure><figcaption><span class="num">2</span>Confirm</figcaption><div class="shot"><img src="v/u-start.webp" alt="Confirm" loading="lazy"></div></figure><div class="tap"><span>Tap Start session</span></div><figure><figcaption><span class="num">3</span>Session running</figcaption><div class="shot"><img src="../../m/w-active.webp" alt="Session running" loading="lazy"></div></figure><div class="tap"><span>One hour left</span></div><figure><figcaption><span class="num">4</span>About to run out</figcaption><div class="shot"><img src="../../m/w-extend.webp" alt="About to run out" loading="lazy"></div></figure><div class="tap"><span>Tap Extend session</span></div><figure><figcaption><span class="num">5</span>Confirm</figcaption><div class="shot"><img src="v/u-extend.webp" alt="Confirm" loading="lazy"></div></figure></div>
+</div>
+
+<div class="blockd">
+<p class="cap"><b>When something goes wrong</b>These error and edge states were recreated for this portfolio in the same design language.</p>
+<div class="g g4 errs">
+<figure><figcaption>The Gateway is offline</figcaption><div class="shot"><img src="v/e-offline.webp" alt="Gateway offline" loading="lazy"></div></figure>
+<figure><figcaption>No sessions left this month</figcaption><div class="shot"><img src="v/e-none.webp" alt="No sessions left" loading="lazy"></div></figure>
+<figure><figcaption>A session has ended</figcaption><div class="shot"><img src="v/e-ended.webp" alt="Session ended" loading="lazy"></div></figure>
+<figure><figcaption>Setup could not find the Gateway</figcaption><div class="shot"><img src="v/e-setup.webp" alt="Setup could not finish" loading="lazy"></div></figure>
+</div>
+</div>
+
+<div class="blockd">
+<p class="cap"><b>The onboarding tour</b>The short tour explains how sessions work before the first one starts.</p>
+<div class="dev"><video class="vidph" src="v/onboarding.mp4" muted loop playsinline autoplay aria-label="Onboarding tour"></video></div>
+</div>
+
+<p class="note">Designs were recreated for this portfolio, so copy and imagery may differ from what shipped.</p>
+</section>
+
+<div class="next" style="margin-top:48px"><a href="../../index.html"><span class="label">Back</span><span>All work</span></a><a href="../bluejeans-mobile/article.html" style="text-align:right"><span class="label">Next project</span><span>Leading the BlueJeans mobile and browser experience →</span></a></div>
+</main>
+<footer class="wrap">Abhishek Bora · Bangalore, India · <a href="mailto:abhishekbora86@gmail.com">abhishekbora86@gmail.com</a></footer>
+</body></html>

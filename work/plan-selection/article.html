@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Redesigning how Verizon shoppers choose an internet plan · Abhishek Bora</title>
+<meta name="claude:search" content="A short article about redesigning how Verizon shoppers choose a home internet plan, followed by the final designs: the prototype, the plan card, the mobile screens, desktop screens and explorations.">
+<meta name="description" content="Four in ten shoppers left the plan page without choosing. The new plan card puts price and speed first.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap">
+<link rel="stylesheet" href="../../css/case.css">
+<link rel="stylesheet" href="../../css/project.css">
+<link rel="stylesheet" href="../../css/story.css">
+<link rel="stylesheet" href="../../css/ds.css">
+<link rel="stylesheet" href="../../css/article.css">
+</head><body>
+<nav class="nav"><div class="wrap"><a class="mark" href="../../index.html">← All work</a>
+<ul><li><a href="../../resume.pdf" target="_blank" rel="noopener">Resume</a></li><li><a href="https://www.linkedin.com/in/abhishekbora/" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="https://dribbble.com/abhishek_bora" target="_blank" rel="noopener">Dribbble</a></li></ul></div></nav>
+<main class="wrap">
+
+<article class="art">
+<p class="meta">Verizon · Principal Designer · Q1 2026 · Mobile web and desktop</p>
+<h1>Redesigning how Verizon shoppers choose an internet plan</h1>
+<hr>
+
+<h2>Why this mattered</h2>
+<p>Verizon Home Internet adds about 350,000 customers every quarter. Yet <b>4 in 10 shoppers who could buy left at one step: choosing a plan.</b> That is about 100,000 people a month.</p>
+<p>As the principal designer on the home internet buying journey, <b>I led this work over one quarter</b>, with two senior designers, product, engineering and research.</p>
+
+<h2>What we learned</h2>
+<p>There was no time for new studies, so we started with what Verizon already knew: years of customer research, recordings of how people used the live site, and a walk through the full purchase. <b>All three sources showed that most shoppers stopped at the plan card.</b></p>
+<ul>
+<li>People came for two things. <b>About 60% of what they tapped was price and speed.</b></li>
+<li>The card mixed those two with offers, gifts, price locks, legal text and other products.</li>
+<li>People opened the details again and again without choosing.</li>
+<li>In interviews, many could not tell the real monthly price. It was worse on mobile.</li>
+</ul>
+<p>The card was crowded for a reason. Many teams at Verizon need a place at this step, and every message ended up on the card.</p>
+
+<h2>The real problem</h2>
+<p>Because shoppers could not compare price and speed, many left without choosing a plan. The business still needed offers and add-ons to be seen.</p>
+<p><b>The new card had to make price and speed easy to compare, and still give offers a clear place.</b> Prices, offers and legal text could not change, and one card had to work for both Fios and 5G Home.</p>
+
+<h2>Finding the answer</h2>
+<p>We sorted everything on the old card into two groups.</p>
+<ul>
+<li><b>On the card:</b> what helps people decide, which is speed, price, savings, price lock and gifts.</li>
+<li><b>One tap away:</b> everything else, such as upload speed, equipment and terms.</li>
+</ul>
+<p>We then tried two ways to show the details: on the card, or on a separate page. We showed both to 20 people on mobile as a quick check. <b>16 of the 20 preferred details opening on the card</b>, because they never lost their place in the comparison.</p>
+<p>Order data settled the add-ons. <b>Only about 1% of orders added Live TV or Home Phone</b>, and about 10% added Perks, so add-ons moved into an optional step. Legal text moved into Details with the same wording.</p>
+
+<h2>One card that holds up</h2>
+<p>The new card is a single component with clear rules, so it stays simple as plans and offers change.</p>
+<ul>
+<li>It covers every state, from default and expanded to unavailable and loading.</li>
+<li>Each part has a content limit built into the content system, so <b>the card cannot grow crowded again.</b></li>
+<li>The same card works for Live TV and Home Phone, and in a chat assistant.</li>
+</ul>
+
+<h2>The outcome</h2>
+<ul>
+<li><b>Live for 25% of shoppers</b>, with a small early lift in people moving to checkout.</li>
+<li>A template in the Verizon Design System.</li>
+<li>The team designed more than 40 screens and about 80 edge cases.</li>
+</ul>
+</article>
+
+<section class="designs">
+
+<div class="blockd">
+<p class="cap"><b>How I worked</b>I followed Verizon's design process, which has five steps.</p>
+<ol class="pflow">
+<li><span>01</span><b>Understand</b>Research, site recordings and the full purchase</li>
+<li><span>02</span><b>Frame</b>One clear question to design for</li>
+<li><span>03</span><b>Explore</b>Essentials on the card, two directions</li>
+<li><span>04</span><b>Test</b>20 people on mobile, plus order data</li>
+<li><span>05</span><b>Ship and measure</b>Live for 25% of shoppers, tracked part by part</li>
+</ol>
+</div>
+
+<div class="blockd">
+<p class="cap"><b>The final design</b>Shoppers choose a plan, add any extra services they want, and then check out.</p>
+<div class="dev"><div class="device"><iframe src="../../proto/index.html#plan" title="Final design prototype" loading="lazy"></iframe></div></div>
+</div>
+
+<div class="blockd">
+<p class="cap"><b>The two directions we tested</b>Each direction had three variations, and you can tap through all of them.</p>
+<p class="cap" style="margin:24px 0 8px"><b style="font-size:14px">Direction 1 · Expand in place</b></p>
+<iframe class="wideproto" src="proto-a/index.html" title="Direction 1, expand in place" loading="lazy"></iframe>
+<p class="cap" style="margin:32px 0 8px"><b style="font-size:14px">Direction 2 · Dedicated plan page</b></p>
+<iframe class="wideproto" src="proto-b/index.html" title="Direction 2, dedicated plan page" loading="lazy"></iframe>
+</div>
+
+<div class="blockd deep">
+<div class="sub"><h3 class="sh">The plan card</h3>
+<p>Tap the states to see how the card changes.</p>
+
+<div class="lab">
+<div class="lab-ctrl">
+<div class="seg" data-g="state" role="tablist" aria-label="Card state">
+<button data-v="default" class="on">Default</button><button data-v="open">Expanded</button><button data-v="selected">Selected</button><button data-v="offer">With offer</button><button data-v="unavail">Unavailable</button><button data-v="loading">Loading</button></div>
+<label class="chk"><input type="checkbox" id="slots"> Show slots</label>
+</div>
+<div class="lab-body">
+<div class="lab-stage"><div id="card" class="pc"></div></div>
+<div class="lab-note"><b id="nt"></b><p id="nd"></p></div>
+</div>
+</div>
+
+
+
+<div class="blk"><h4 class="h4">Content guidelines</h4>
+<p>Marketing and content teams add new plans and offers every few weeks. Without limits, each one makes the card longer, which is how it got crowded in the first place. These guidelines set what can go in each part of the card. They are written for content writers and product managers, and the limits are built into the content system, so a card cannot be published if it breaks them. Every card also meets accessibility basics: a clear read order, large tap targets and good contrast.</p>
+<div class="anno" id="anno">
+<div class="side l">
+<div class="nt" data-t="nm"><b>Plan name</b>Up to 3 words</div>
+<div class="nt" data-t="lock"><b>Price lock</b>One line, same wording on every plan</div>
+<div class="nt" data-t="ben"><b>Benefits</b>Up to 2, about 8 words each</div>
+<div class="nt" data-t="gift"><b>Offer slot</b>1 offer and 1 gift at most</div>
+</div>
+<div class="acard"><div class="pc open static">
+<div class="hd"><div><div class="ty">Fios Fiber</div><div class="nm" data-a="nm">1 Gig</div></div><div class="pr" data-a="pr"><s>$99.99/mo</s><b>$89.99<i>/mo</i></b></div></div>
+<div class="ft" data-a="lock"><svg class="i" viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg><span>5-year price guarantee*</span></div>
+<div class="hr"></div>
+<div data-a="ben"><div class="ft"><svg class="i" viewBox="0 0 24 24"><path d="M4 15a8 8 0 1 1 16 0"/><path d="M12 15l4-4"/></svg><span>Download and upload speeds of up to 940 Mbps</span></div>
+<div class="ft"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="13" width="18" height="6" rx="1"/><path d="M7 16h.01M10 16h.01"/></svg><span>Router and Whole-Home Wi-Fi included<small>Supports up to 50 devices</small></span></div></div>
+<div class="gift" data-a="gift"><span class="g">amazon</span><span><span class="tag">INCLUDED WITH PLAN</span><br>$200 Amazon Gift Card</span></div>
+<div class="cta" style="padding-right:0"><span data-a="det">Details</span><span class="dk">Add to cart</span></div>
+</div></div>
+<div class="side r">
+<div class="nt" data-t="pr"><b>Price</b>Monthly price first, AutoPay noted. No other prices</div>
+<div class="nt" data-t="det"><b>Legal text</b>Never on the card, only in Details</div>
+</div>
+</div>
+</div>
+
+<div class="two-col blk">
+<div><h4 class="h4">One card for every product</h4><p>These are the Live TV and Home Phone versions of the card.</p>
+<div class="prods"><img src="v/card-tv.webp" alt="Fios TV card" loading="lazy"><img src="v/card-phone.webp" alt="Fios Home Phone card" loading="lazy"></div></div>
+<div><h4 class="h4">Ready for AI chat</h4><p>This is how the same card appears inside a chat assistant.</p>
+<div class="chat">
+<div class="b u">What is the cheapest plan over 500 Mbps?</div>
+<div class="b a">The 1 Gig plan is the best value above 500 Mbps.
+<div class="mini"><span>Fios Fiber</span><b>1 Gig</b><em>$89.99/mo · 5-year price lock</em><a>Add to cart</a></div></div>
+</div></div>
+</div>
+
+<div class="blk"><h4 class="h4">Tracking</h4>
+<p>Before, tracking only showed clicks on the page as a whole. There was no way to tell which part of the card helped people decide. Each part of the new card now has its own event, defined with the product analytics and engineering teams, so the next version is based on what people actually use.</p>
+<table class="gt">
+<tr><th>plan_card_view</th><td>A card is seen on screen</td></tr>
+<tr><th>plan_card_open</th><td>A card is opened</td></tr>
+<tr><th>plan_details_view</th><td>Details are opened</td></tr>
+<tr><th>offer_view / offer_select</th><td>The offer is seen or chosen</td></tr>
+<tr><th>gift_select</th><td>A gift is picked</td></tr>
+<tr><th>plan_add_to_cart</th><td>Add to cart is tapped</td></tr>
+</table>
+<p class="s" style="margin-top:8px">Each event carries the plan, price, offer, position on the page and device.</p></div>
+</div>
+
+<div class="sub"><h3 class="sh">The updated journey</h3>
+<p>These are the four main screens in order, and each one scrolls. People who only want internet skip the two optional screens.</p>
+<div class="sflow">
+<figure><figcaption><span class="num">1</span>Choose a plan</figcaption><div class="shot crop"><img src="v/fin-plans.webp" alt="Choose a plan" loading="lazy"></div></figure>
+<div class="tap"><span>Tap Add to cart</span></div>
+<figure><figcaption><span class="num">2</span>Services hub <em>Optional</em></figcaption><div class="shot crop"><img src="v/fin-hub.webp" alt="Optional services hub" loading="lazy"></div></figure>
+<div class="tap"><span>Tap Shop on Live TV</span></div>
+<figure><figcaption><span class="num">3</span>Live TV <em>Optional</em></figcaption><div class="shot crop"><img src="v/fin-tv.webp" alt="Live TV" loading="lazy"></div></figure>
+<div class="tap"><span>Tap Add to cart</span></div>
+<figure><figcaption><span class="num">4</span>Review and checkout</figcaption><div class="shot crop"><img src="v/fin-review.webp" alt="Review your order" loading="lazy"></div></figure>
+</div>
+
+</div>
+
+</div>
+</div>
+
+
+
+
+<div class="blockd">
+<p class="cap"><b>Desktop</b>One of the senior designers scaled the mobile designs to desktop.</p>
+<div class="g g2"><img src="v/d1.webp" alt="" loading="lazy"><img src="v/d2.webp" alt="" loading="lazy"><img src="v/d3.webp" alt="" loading="lazy"><img src="v/d4.webp" alt="" loading="lazy"></div>
+</div>
+
+<div class="blockd">
+<p class="cap"><b>Explorations</b>These are some of the early explorations of the plan card.</p>
+<div class="g g4"><img src="v/e1.webp" alt="" loading="lazy"><img src="v/e2.webp" alt="" loading="lazy"><img src="v/e3.webp" alt="" loading="lazy"><img src="v/e4.webp" alt="" loading="lazy"></div>
+</div>
+
+<p class="note">Shared with permission at low resolution. Designs were recreated for this portfolio, so copy, pricing and imagery may differ from what shipped.</p>
+</section>
+
+<div class="next" style="margin-top:48px"><a href="../../index.html"><span class="label">Back</span><span>All work</span></a><a href="../wifi-backup/article.html" style="text-align:right"><span class="label">Next project</span><span>Designing Verizon's new backup internet service →</span></a></div>
+</main>
+<footer class="wrap">Abhishek Bora · Bangalore, India · <a href="mailto:abhishekbora86@gmail.com">abhishekbora86@gmail.com</a></footer>
+<script>
+{
+const I={lock:'<path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/>',gift:'<rect x="3" y="9" width="18" height="12" rx="1"/><path d="M3 13h18M12 9v12"/><path d="M12 9c-2-4-6-4-6-1s6 1 6 1zm0 0c2-4 6-4 6-1s-6 1-6 1z"/>',speed:'<path d="M4 15a8 8 0 1 1 16 0"/><path d="M12 15l4-4"/>',router:'<rect x="3" y="13" width="18" height="6" rx="1"/><path d="M7 16h.01M10 16h.01M12 8a5 5 0 0 1 4 2M8 10a5 5 0 0 1 4-2"/>'};
+const ic=k=>`<svg class="i" viewBox="0 0 24 24">${I[k]}</svg>`;
+const T={en:{type:'Fios Fiber',name:'1 Gig',lock:'5-year price guarantee*',gifts:'2 special gifts on us',sp:'Download and upload speeds of up to 940 Mbps',rt:'Router and Whole-Home Wi-Fi included',rts:'Supports up to 50 devices',incl:'INCLUDED WITH PLAN',g:'$200 Amazon Gift Card',det:'Details',add:'Add to cart',added:'Added',rib:'Save $49 on pro setup',na:'Not available at your address. See other plans.'},
+es:{type:'Fios Fibra',name:'1 Gig',lock:'Precio garantizado por 5 años*',gifts:'2 regalos especiales de nuestra parte',sp:'Velocidades de descarga y carga de hasta 940 Mbps',rt:'Router y Wi-Fi para todo el hogar incluidos',rts:'Admite hasta 50 dispositivos',incl:'INCLUIDO CON EL PLAN',g:'Tarjeta de regalo de Amazon de $200',det:'Detalles',add:'Agregar al carrito',added:'Agregado',rib:'Ahorra $49 en la instalación',na:'No disponible en tu dirección. Mira otros planes.'}};
+const N={default:['Default','The card starts closed and shows only speed, price, price lock and gifts, so plans are easy to compare.'],open:['Expanded','The card opens in place, and the speeds, equipment, gift and buttons appear without leaving the list.'],selected:['Selected','Add to cart turns green and the checkout bar updates. The card stays open so the choice is clear.'],offer:['With offer','The offer sits in its own slot at the top. The rest of the card does not move or grow.'],unavail:['Unavailable','The card is greyed out with a short reason and a way forward, instead of disappearing.'],loading:['Loading','A placeholder in the same shape holds the space, so the page does not jump when prices arrive.']};
+let st={state:'default',lang:'en'};
+const card=document.getElementById('card');
+function render(){const t=T[st.lang],s=st.state;
+card.className='pc '+(s==='open'||s==='offer'?'open ':'')+(s==='selected'?'selected ':'')+(s==='unavail'?'unavail ':'')+(s==='loading'?'loading ':'')+(document.getElementById('slots').checked?'showslots':'');
+const sk=s==='loading'?' sk':'';
+card.innerHTML=(s==='offer'?`<div class="ribbon">${t.rib}</div>`:'')+
+`<span class="slot" style="top:22px">1</span><span class="slot" style="top:44px;left:auto;right:-12px">2</span>
+<div class="hd"><div class="${sk}"><div class="ty">${t.type}</div><div class="nm">${t.name}</div></div><div class="pr${sk}"><s>$99.99/mo</s><b>$89.99<i>/mo</i></b></div></div>
+<span class="slot" style="top:86px">3</span><div class="ft${sk}">${ic('lock')}<span>${t.lock}</span></div>
+<span class="slot" style="top:118px">5</span><div class="ft${sk}">${ic('gift')}<span>${t.gifts}</span></div>
+<div class="more"><div><div class="hr"></div>
+<span class="slot" style="top:178px">4</span><div class="ft">${ic('speed')}<span>${t.sp}</span></div>
+<div class="ft">${ic('router')}<span>${t.rt}<small>${t.rts}</small></span></div>
+<div class="gift"><span class="g">amazon</span><span><span class="tag">${t.incl}</span><br>${t.g}</span></div>
+<span class="slot" style="bottom:22px">6</span><div class="cta"><span>${t.det}</span><span class="dk">${s==='selected'?'✓ '+t.added:t.add}</span></div>
+</div></div>`+(s==='unavail'?`<div class="msg">${t.na}</div>`:'')+
+(s==='unavail'||s==='loading'?'':'<svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>');
+document.getElementById('nt').textContent=N[s][0];document.getElementById('nd').textContent=N[s][1];}
+document.querySelectorAll('.seg').forEach(g=>g.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;g.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));st[g.dataset.g]=b.dataset.v;render()}));
+document.getElementById('slots').addEventListener('change',render);
+card.tabIndex=0;
+const tog=()=>{if(st.state==='unavail'||st.state==='loading')return;st.state=(st.state==='default')?'open':'default';document.querySelectorAll('[data-g=state] button').forEach(x=>x.classList.toggle('on',x.dataset.v===st.state));render()};
+card.addEventListener('click',e=>{if(e.target.closest('.cta'))return;tog()});
+card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();tog()}});
+render();
+}
+</script>
+<script>
+{const A=document.getElementById('anno');
+function place(){if(!A)return;const narrow=innerWidth<=820;A.querySelectorAll('.nt').forEach(n=>{if(narrow){n.style.top='';return}const t=A.querySelector('[data-a="'+n.dataset.t+'"]');if(!t)return;const ar=A.getBoundingClientRect(),tr=t.getBoundingClientRect();n.style.top=(tr.top-ar.top+tr.height/2-9)+'px'})}
+addEventListener('resize',place);addEventListener('load',place);place();setTimeout(place,600);}
+</script>
+</body></html>

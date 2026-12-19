@@ -1,0 +1,79 @@
+/* Portfolio design system: tokens and overrides. Loaded last on every page. */
+:root{--blue:#1E3282;--b100:#E3E8F8;--b50:#F4F6FD;--red:#F0466B;--ink:#0F1115;--muted:#5D6370;--line:#E4E6EA;--panel:#F4F6FD;--band:#1E3282;--hl:#E3E8F8;--hlink:#1E3282;--wrap:1120px;
+--h1:clamp(30px,3.6vw,44px);--h2:clamp(22px,2.4vw,28px);--h3:20px;--h2s:clamp(22px,2.4vw,28px)}
+body{font-size:15px;line-height:1.6}
+p,li{max-width:640px}
+.wrap{max-width:var(--wrap)}
+/* nav on blue */
+.nav{background:var(--blue)!important;border-bottom-color:transparent!important}
+.nav .mark,.nav ul a{color:rgba(255,255,255,.8)!important}.nav ul a:hover{color:#fff!important}
+.nav ul a::after{background:#fff!important}
+.nav .btn{background:#fff!important;color:var(--blue)!important}
+.nav.on{background:rgba(255,255,255,.94)!important;border-bottom-color:var(--line)!important}
+.nav.on .mark,.nav.on ul a{color:var(--muted)!important}.nav.on ul a:hover{color:var(--ink)!important}.nav.on ul a::after{background:var(--ink)!important}
+.nav.on .btn{background:var(--blue)!important;color:#fff!important}
+/* hero bands */
+.intro,header.head{color:#fff}
+.intro::before,header.head::before{background:var(--blue)!important}
+.intro h1,header.head h1{color:#fff}
+.intro .txt,.intro .txt p,header.head .lede{color:rgba(255,255,255,.78)!important}
+.intro .hey,header.head .label{color:rgba(255,255,255,.6)!important}
+.intro mark{background:rgba(255,255,255,.14)!important;color:#fff!important}
+header.head .facts{border-top:1px solid rgba(255,255,255,.2)!important}
+header.head .facts .label{color:rgba(255,255,255,.6)!important}
+header.head .facts span{color:#fff}
+/* type */
+h1{font-size:var(--h1)}
+.item h3{font-size:var(--h3)!important;line-height:1.3}
+.ch h3,.ub h3,.fr h3,.h4,.spec h4,.sn h3,.snap h3,.decs figcaption b{font-size:var(--h3)!important;font-weight:500;line-height:1.3}
+.s,.cap,figcaption,.gt,.lab-note p{font-size:13px}
+/* buttons and links */
+.btn{background:var(--blue);color:#fff}
+.btn.ghost{color:var(--blue);box-shadow:inset 0 0 0 1.5px var(--blue)}
+a{color:inherit}
+/* highlights: red only for numbers */
+.out b,.nums b{color:var(--red)!important}
+.ch .n,.label.step{color:var(--blue)!important}
+.sn2{background:var(--blue)!important}
+.proc div{border-top-color:var(--blue)!important}
+.stepbar a.on{background:var(--blue)!important}
+/* panels */
+.sn>div,.learn .th,.lab,.chat,.hero-final,.decide,.sowhat,.jopt,.card-p{background:var(--b50)!important}
+.sowhat,.decide{border-left-color:var(--blue)!important}
+.jn.k{background:var(--blue)!important}
+.mark{color:inherit}
+/* images on white */
+.img,.ub>img,.ub figure img,.pair2 img,.winner img,.decs img,.gal img{border:1px solid #E4E6EA;border-radius:12px;box-shadow:0 4px 16px rgba(15,17,21,.06)!important}
+header.head .kpi{color:rgba(255,255,255,.75)!important}header.head .kpi b{color:#fff!important}
+
+/* Warmth: serif titles, tighter heights */
+@font-face{font-family:"Lora";src:url("../fonts/lora-latin-600-normal.woff2") format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Lora";src:url("../fonts/lora-latin-700-normal.woff2") format("woff2");font-weight:700;font-display:swap}
+.intro h1.hi{font-family:"Lora",Georgia,serif!important;font-weight:600!important;letter-spacing:-.015em!important}
+header.head h1{line-height:1.12}
+.head{padding:clamp(24px,4vw,44px) 0 clamp(24px,3vw,36px)}
+.ch{padding-top:clamp(32px,4.5vw,56px)}
+
+/* One sans family everywhere: labels and numbers use Geist, not Geist Mono */
+:root{--mono:"Geist","Helvetica Neue",Arial,sans-serif}
+.label,.ch .n,.item .n,.proc .label,.facts .label{font-family:"Geist","Helvetica Neue",Arial,sans-serif!important;letter-spacing:.06em}
+header.head h1{font-size:clamp(28px,2.7vw,36px)!important;text-wrap:balance}
+
+/* Mobile and touch: compact top bar, readable sizes, clear hit areas */
+.nav ul a,.nav .mark{display:inline-flex;align-items:center;min-height:44px;padding:0 4px}
+.seg button{min-height:40px}
+.next a{display:block;padding:8px 0}
+@media(max-width:760px){
+ .nav{position:static!important}
+ .nav .wrap{height:52px!important}
+ .nav ul{display:flex!important;gap:16px}
+ .nav ul a,.nav .mark{font-size:14px}
+ .next{flex-direction:column;gap:12px;padding-bottom:40px}
+ .next a{text-align:left!important}
+ .next a span+span{font-size:18px!important;line-height:1.35}
+ .lab-note b{font-size:15px!important}
+ .lab-note p,.deep p,.blk p,.track p{font-size:14px!important;line-height:1.6}
+ .anno .nt{font-size:13px}.anno .nt b{font-size:14px}
+ .h4,.deep .h4{font-size:15px!important}
+ .seg{width:100%;justify-content:center}
+}
