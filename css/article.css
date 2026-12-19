@@ -221,3 +221,12 @@ button[data-s]{min-height:44px}
  .art .fx{margin:16px 0 24px}
  .art .nums{margin:14px 0 4px}
 }
+/* scannable headings on Verizon pages */
+.art.lv hr+h2{border-top:0!important;padding-top:0!important;margin-top:28px!important}
+.blockd .cap b{font-size:18px!important;font-weight:580!important;letter-spacing:-.01em;margin-bottom:4px!important;color:var(--ink)}
+@media(max-width:760px){.blockd .cap b{font-size:17px!important}}
+.deep .sh,.sub .sh{font-size:18px!important;font-weight:580!important;letter-spacing:-.01em}
+.h4,.deep .h4{font-weight:580!important}
+.wb-copy h3{font-weight:580!important}
+@media(max-width:760px){.deep .sh,.sub .sh{font-size:17px!important}}
+.art h1{font-family:"Lora",Georgia,serif!important;font-weight:600!important;letter-spacing:-.015em!important}
